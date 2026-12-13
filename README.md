@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Abdur Rehman 👋
 
-<!--
-**mabdurrehman2006/mabdurrehman2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year Computer Science student at the University of Exeter.
 
-Here are some ideas to get you started:
+Interested in software engineering, backend development and DevOps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+## Projects
+
+- [WSL Striker Recommender](https://github.com/mabdurrehman2006/Football-Player-Recommendation-System) — Football scouting API built with Python, FastAPI and Docker.
+
+## Open Source
+
+- [claude-career-skills #21](https://github.com/TaigaTi/claude-career-skills/pull/21) — Added CI workflows for Python static checks and ShellCheck. (Merged)
