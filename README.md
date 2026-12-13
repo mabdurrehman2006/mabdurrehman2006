@@ -1,4 +1,4 @@
-# Hi, I'm Abdur Rehman 👋
+# Hi there, I'm Abdur Rehman
 
 Second-year Computer Science student at the University of Exeter.
 
