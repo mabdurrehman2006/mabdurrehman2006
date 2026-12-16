@@ -21,3 +21,4 @@ Interested in software engineering, backend development and DevOps.
 ## Open Source
 
 - [claude-career-skills #21](https://github.com/TaigaTi/claude-career-skills/pull/21) — Added CI workflows for Python static checks and ShellCheck. (Merged)
+- [stratum-open #285](https://github.com/stratum-org/stratum-open/pull/285) — Added six parametrised Pytest cases covering SQL injection and CORS detection.
